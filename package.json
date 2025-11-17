@@ -1,0 +1,66 @@
+{
+  "name": "create-efr-app",
+  "type": "module",
+  "version": "0.0.1",
+  "packageManager": "pnpm@10.5.0+sha512.11106a5916c7406fe4b8cb8e3067974b8728f47308a4f5ac5e850304afa6f57e2847d7950dfe78877d8d36bfb401d381c4215db3a4c3547ffa63c14333a6fa51",
+  "description": "Scaffold modern full-stack applications with best practices baked in",
+  "author": "eggfriedrice24",
+  "license": "MIT",
+  "homepage": "https://github.com/eggfriedrice24/create-efr-app#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eggfriedrice24/create-efr-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eggfriedrice24/create-efr-app/issues"
+  },
+  "keywords": [
+    "create-app",
+    "scaffold",
+    "cli",
+    "tauri",
+    "react",
+    "nextjs",
+    "typescript",
+    "shadcn-ui",
+    "drizzle",
+    "starter",
+    "template",
+    "boilerplate"
+  ],
+  "bin": {
+    "create-efr-app": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format:check": "eslint .",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "giget": "^2.0.0",
+    "ora": "^8.1.1",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^6.2.0",
+    "@types/node": "^24.10.1",
+    "@types/prompts": "^2.4.9",
+    "eslint": "^9.39.1",
+    "eslint-plugin-format": "^1.0.2",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "~5.9.3"
+  }
+}
