@@ -69,24 +69,18 @@ create-efr-app/
 │   ├── index.ts           # CLI entry point
 │   ├── cli.ts             # Main CLI logic
 │   ├── prompts.ts         # Interactive prompts
-│   ├── scaffold.ts        # Project scaffolding
+│   ├── scaffold.ts        # Project scaffolding (fetches from GitHub)
 │   ├── types.ts           # TypeScript types
 │   ├── installers/        # Base and addon installers
-│   │   ├── base.ts
-│   │   └── addons.ts
+│   │   ├── base.ts        # GitHub repo references for templates
+│   │   └── addons.ts      # Addon configurations
 │   └── utils/             # Helper utilities
-│       ├── files.ts
-│       └── package.ts
-├── templates/             # Project templates
-│   ├── base-tauri-react/
-│   ├── base-web-react/
-│   └── addons/
-│       ├── shadcn/
-│       ├── drizzle/
-│       ├── trpc/
-│       └── tanstack-query/
+│       ├── files.ts       # File operations & token replacement
+│       └── package.ts     # Package.json updates
 └── dist/                  # Build output
 ```
+
+**Note**: Templates are fetched from GitHub repositories (using giget) rather than bundled locally. This keeps the CLI package size small and allows templates to be updated independently.
 
 ## Contributing
 
